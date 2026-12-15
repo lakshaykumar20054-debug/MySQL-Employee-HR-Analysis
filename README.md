@@ -1,19 +1,12 @@
-# Employee Management & HR Database Analysis
+# Employee & HR Analytics Database (MySQL)
 
-**Tool:** MySQL
+## Dataset source
+IBM HR Analytics sample: https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset
 
-## Overview
-A relational database project for employee and HR analysis using SQL.
+Fictional/simulated HR sample, not actual employee records. Verify original column names before import.
 
-## Dataset
-`employees.csv` includes 22 synthetic records with fields: employee_id, employee_name, department, job_title, hire_date, salary, employment_status. No real personal data is included.
+## Project workflow
+See the reproducible analysis artifact in project_artifacts/hr_analysis.sql. Download the source dataset from the provider before running/importing it. Keep the original source citation and license with any derived work.
 
-## Workflow
-1. Import the CSV and inspect the schema.
-2. Clean and validate records.
-3. Create summaries and group comparisons.
-4. Document insights and limitations.
-
-Open [index.html](index.html) for the responsive HTML/CSS preview.
-
-Author: Lakshay Kumar · https://github.com/lakshaykumar20054-debug
+## Current delivery status
+The README and project artifact are being added to this repository. Binary workbook/dashboard files and verified screenshots are not claimed as complete unless they are present in the repository.
