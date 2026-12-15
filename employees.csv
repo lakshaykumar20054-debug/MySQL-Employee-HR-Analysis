@@ -1,0 +1,23 @@
+employee_id,employee_name,department,job_title,hire_date,salary,employment_status
+5001,Aarav Sharma,Sales,Analyst,2017-01-15,28000,Inactive
+5002,Diya Verma,IT,Executive,2018-02-15,30340,Active
+5003,Kabir Singh,HR,Manager,2019-03-15,32680,Active
+5004,Meera Gupta,Finance,Associate,2020-04-15,35020,Active
+5005,Rohan Sharma,Operations,Analyst,2021-05-15,37360,Active
+5006,Aarav Verma,Sales,Executive,2022-06-15,39700,Active
+5007,Diya Singh,IT,Manager,2023-07-15,42040,Active
+5008,Kabir Gupta,HR,Associate,2024-08-15,44380,Active
+5009,Meera Sharma,Finance,Analyst,2025-09-15,46720,Inactive
+5010,Rohan Verma,Operations,Executive,2017-10-15,49060,Active
+5011,Aarav Singh,Sales,Manager,2018-11-15,51400,Active
+5012,Diya Gupta,IT,Associate,2019-12-15,53740,Active
+5013,Kabir Sharma,HR,Analyst,2020-01-15,56080,Active
+5014,Meera Verma,Finance,Executive,2021-02-15,58420,Active
+5015,Rohan Singh,Operations,Manager,2022-03-15,60760,Active
+5016,Aarav Gupta,Sales,Associate,2023-04-15,63100,Active
+5017,Diya Sharma,IT,Analyst,2024-05-15,65440,Inactive
+5018,Kabir Verma,HR,Executive,2025-06-15,67780,Active
+5019,Meera Singh,Finance,Manager,2017-07-15,70120,Active
+5020,Rohan Gupta,Operations,Associate,2018-08-15,72460,Active
+5021,Aarav Sharma,Sales,Analyst,2019-09-15,74800,Active
+5022,Diya Verma,IT,Executive,2020-10-15,77140,Active
