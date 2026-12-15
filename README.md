@@ -1,7 +1,19 @@
-# Employee & HR Analytics Database (MySQL)
+# Employee HR Analysis (MySQL)
 
-**Dataset:** IBM HR Analytics sample, https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset. This is simulated sample data, not actual employee records.
+## Dataset disclosure
+The included `employees.csv` is a small **synthetic demonstration dataset created for SQL practice**. It is not real employee records and must not be represented as an actual company's HR data. It has 22 rows, so findings are illustrative only.
 
-Create the schema and run the queries in project_artifacts/hr_analysis.sql. Validate the downloaded CSV column names before import. Questions include headcount by department, attrition rate, tenure bands, average income by role and overtime comparison.
+## Questions explored
+- Active headcount by department
+- Average salary by role and department
+- Hiring trend by year
+- Salary ranking within each department
+- Active vs inactive employee counts
 
-A real employee database is not used. SQL starter script added; download the source sample before execution.
+## Run
+1. Create a database and import `employees.csv` as table `employees`.
+2. Confirm columns: employee_id, employee_name, department, job_title, hire_date, salary, employment_status.
+3. Run `analysis_queries.sql` in MySQL 8.0+.
+
+## Limitations
+Small sample; salary figures are synthetic; no company-wide conclusions should be drawn.
